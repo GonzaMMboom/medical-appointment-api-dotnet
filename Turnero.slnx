@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Turnero.Api/Turnero.Api.csproj" />
+  <Project Path="Turnero.Application/Turnero.Application.csproj" />
+  <Project Path="Turnero.Domain/Turnero.Domain.csproj" />
+  <Project Path="Turnero.Infrastructure/Turnero.Infrastructure.csproj" />
+</Solution>

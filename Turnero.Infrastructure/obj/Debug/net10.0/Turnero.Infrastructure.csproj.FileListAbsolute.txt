@@ -1,0 +1,38 @@
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.deps.json
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.runtimeconfig.json
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Application.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Domain.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Domain.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Application.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.AssemblyInfo.cs
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero..A69F9FC4.Up2Date
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\refint\Turnero.Infrastructure.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.genruntimeconfig.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\ref\Turnero.Infrastructure.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.deps.json
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.runtimeconfig.json
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Infrastructure.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Application.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Domain.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Domain.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\bin\Debug\net10.0\Turnero.Application.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.csproj.AssemblyReference.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.AssemblyInfoInputs.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.AssemblyInfo.cs
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.csproj.CoreCompileInputs.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero..A69F9FC4.Up2Date
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\refint\Turnero.Infrastructure.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\Turnero.Infrastructure.genruntimeconfig.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Infrastructure\obj\Debug\net10.0\ref\Turnero.Infrastructure.dll

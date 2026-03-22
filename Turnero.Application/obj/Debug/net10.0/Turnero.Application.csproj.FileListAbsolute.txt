@@ -1,0 +1,30 @@
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.csproj.AssemblyReference.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.AssemblyInfoInputs.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.AssemblyInfo.cs
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.csproj.CoreCompileInputs.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Application.deps.json
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Application.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Application.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Domain.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Domain.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero..E8F59D2E.Up2Date
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\refint\Turnero.Application.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Application\obj\Debug\net10.0\ref\Turnero.Application.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Application.deps.json
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Application.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Application.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Domain.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\bin\Debug\net10.0\Turnero.Domain.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.csproj.AssemblyReference.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.AssemblyInfoInputs.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.AssemblyInfo.cs
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.csproj.CoreCompileInputs.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero..E8F59D2E.Up2Date
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\refint\Turnero.Application.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\Turnero.Application.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Application\obj\Debug\net10.0\ref\Turnero.Application.dll

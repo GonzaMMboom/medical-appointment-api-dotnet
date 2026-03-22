@@ -1,0 +1,22 @@
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\bin\Debug\net10.0\Turnero.Domain.deps.json
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\bin\Debug\net10.0\Turnero.Domain.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\bin\Debug\net10.0\Turnero.Domain.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.AssemblyInfoInputs.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.AssemblyInfo.cs
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\refint\Turnero.Domain.dll
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.pdb
+C:\Users\gonma\Portafolio Trabajo\Proyectos .NET\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\ref\Turnero.Domain.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\bin\Debug\net10.0\Turnero.Domain.deps.json
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\bin\Debug\net10.0\Turnero.Domain.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\bin\Debug\net10.0\Turnero.Domain.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.AssemblyInfoInputs.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.AssemblyInfo.cs
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.csproj.CoreCompileInputs.cache
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\refint\Turnero.Domain.dll
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\Turnero.Domain.pdb
+c:\Users\gonma\Portafolio Trabajo\Proyectos .NET\Proyectos Listos\ApiTurnero\Turnero.Domain\obj\Debug\net10.0\ref\Turnero.Domain.dll

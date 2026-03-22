@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "HtrKIhOGv+U=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\gonma\\Portafolio Trabajo\\Proyectos .NET\\Proyectos Listos\\ApiTurnero\\Turnero.Application\\Turnero.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gonma\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\gonma\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
